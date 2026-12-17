@@ -1,0 +1,9 @@
+path: C:/Users/user/Desktop/大四上/garbage_project/dataset_v3_clean
+train: train/images
+val: valid/images
+test: test/images
+nc: 3
+names:
+  0: Paper
+  1: Plastic
+  2: metal

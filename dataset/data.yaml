@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 3
+names: ['Paper', 'Plastic', 'metal']
+
+roboflow:
+  workspace: s-workspace-i9w2m
+  project: yolo-waste-detection-mzu1h
+  version: 1
+  license: CC BY 4.0
+  url: https://app.roboflow.com/s-workspace-i9w2m/yolo-waste-detection-mzu1h/1
