@@ -1,0 +1,20 @@
+{
+  "limits": {
+    "0": {"min": 1100, "max": 1100},
+    "1": {"min": 600, "max": 600},
+    "2": {"min": 2500, "max": 2500},
+    "3": {"min": 2500, "max": 2500}
+  },
+  "sequences": {
+    "home": [
+      {"channel": 0, "us": 1100, "wait": 2.0},
+      {"channel": 2, "us": 2500, "wait": 2.0},
+      {"channel": 1, "us": 600, "wait": 2.0},
+      {"channel": 3, "us": 2500, "wait": 2.0}
+    ],
+    "pick": [],
+    "paper": [],
+    "metal": [],
+    "plastic": []
+  }
+}

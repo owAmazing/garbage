@@ -1,0 +1,11 @@
+path: C:/Users/user/Desktop/garbage/dataset_v4_custom
+
+train: train/images
+val: valid/images
+test: test/images
+
+nc: 3
+names:
+  0: paper
+  1: plastic
+  2: metal

@@ -1,0 +1,10 @@
+{
+  "format": "raw_yolo_detect_4plus_nc",
+  "input_size": 512,
+  "names": [
+    "paper",
+    "plastic",
+    "metal"
+  ],
+  "sha256": "67f82e2c32f5aa9d17773bf80328de86ae1325bd2d379d34d25b51d0985879b2"
+}

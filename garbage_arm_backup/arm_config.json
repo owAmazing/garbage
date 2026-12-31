@@ -1,0 +1,27 @@
+{
+  "limits": {
+    "0": {
+      "min": null,
+      "max": null
+    },
+    "1": {
+      "min": null,
+      "max": null
+    },
+    "2": {
+      "min": null,
+      "max": null
+    },
+    "3": {
+      "min": null,
+      "max": null
+    }
+  },
+  "sequences": {
+    "home": [],
+    "pick": [],
+    "paper": [],
+    "metal": [],
+    "plastic": []
+  }
+}
